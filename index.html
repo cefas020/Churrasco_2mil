@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#321b12">
+  <meta name="description" content="Peça seu churrasquinho favorito em Sena Madureira. Escolha seus itens, confira o total e finalize pelo WhatsApp.">
+  <title>Churrasquinho do Cristo | Sena Madureira</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#inicio" aria-label="Churrasquinho do Cristo, início">
+        <span class="brand-mark" aria-hidden="true">🔥</span><span>Churrasquinho <strong>do Cristo</strong></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#cardapio">Cardápio</a><a href="#como-pedir">Como pedir</a><a href="#visite">Onde estamos</a>
+      </nav>
+      <div class="header-actions"><span id="store-status" class="status-pill"><span class="status-dot" aria-hidden="true"></span><span>Consultando horário</span></span><a class="button button-small button-primary" href="#cardapio">Ver cardápio <span aria-hidden="true">↓</span></a></div>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Abrir menu">☰</button>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Navegação móvel" hidden><a href="#cardapio">Cardápio</a><a href="#como-pedir">Como pedir</a><a href="#visite">Onde estamos</a></nav>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-photo" role="img" aria-label="Espetinhos dourados assando sobre uma churrasqueira com brasa"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content"><span class="eyebrow"><span aria-hidden="true">✦</span> Brasa acesa, sabor de verdade</span><h1 id="hero-title">O sabor do churrasquinho que você merece!</h1><p>Seu espetinho favorito, feito na brasa e do jeitinho que combina com você.</p><div class="hero-buttons"><a class="button button-primary" href="#cardapio">Escolher meu pedido <span aria-hidden="true">→</span></a><a class="button button-ghost" href="#como-pedir">Como funciona?</a></div><div class="hero-note"><span aria-hidden="true">📍</span> Sena Madureira · Acre</div></div>
+      <div class="hero-badge"><span aria-hidden="true">🔥</span><span><strong>Feito na brasa</strong><small>Escolha seus favoritos</small></span></div>
+    </section>
+
+    <section class="menu-section section-wrap" id="cardapio" aria-labelledby="menu-title">
+      <div class="section-heading"><div><span class="eyebrow eyebrow-dark">Escolha com vontade</span><h2 id="menu-title">Nosso cardápio</h2><p>Adicione seus favoritos ao pedido. O total é atualizado na hora.</p></div><div class="menu-heading-actions"><button class="button button-outline" id="create-custom-plate" type="button">🍽 Monte seu prato</button><button class="button button-outline" id="repeat-order" type="button" hidden>↻ Repetir último pedido</button></div></div>
+      <div class="menu-toolbar"><div class="category-tabs" id="category-tabs" role="group" aria-label="Filtrar cardápio"></div><label class="search-box"><span aria-hidden="true">⌕</span><span class="sr-only">Buscar no cardápio</span><input id="menu-search" type="search" placeholder="Buscar item..." autocomplete="off"></label></div>
+      <p class="results-label" id="results-label" aria-live="polite"></p>
+      <div class="product-grid" id="product-grid"></div>
+      <div class="menu-footnote"><span aria-hidden="true">ℹ</span> Valores fictícios para demonstração. Confirme os preços com o estabelecimento.</div>
+    </section>s
+
+    <section class="order-how" id="como-pedir" aria-labelledby="how-title"><div class="section-wrap"><div class="section-heading centered"><div><span class="eyebrow">Simples assim</span><h2 id="how-title">Como pedir</h2><p>Do seu jeito, em poucos passos.</p></div></div><div class="steps-grid"><article class="step-card"><span class="step-number">01</span><span class="step-icon" aria-hidden="true">🍢</span><h3>Escolha seus favoritos</h3><p>Explore o cardápio e adicione espetinhos, acompanhamentos e bebidas.</p></article><article class="step-card"><span class="step-number">02</span><span class="step-icon" aria-hidden="true">🧾</span><h3>Revise seu pedido</h3><p>Confira os itens, ajuste as quantidades e veja o total antes de confirmar.</p></article><article class="step-card"><span class="step-number">03</span><span class="step-icon" aria-hidden="true">💬</span><h3>Confirme pelo WhatsApp</h3><p>Confira os dados, confirme o pedido e envie a mensagem pronta para o estabelecimento.</p></article></div></div></section>
+
+    <section class="visit-section section-wrap" id="visite" aria-labelledby="visit-title"><div class="visit-card"><div class="visit-copy"><span class="eyebrow eyebrow-dark">Fale com a gente</span><h2 id="visit-title">Estamos por aqui.</h2><p>Use o WhatsApp para tirar dúvidas e falar com o estabelecimento.</p><a class="button button-green" id="contact-link" href="#">Contato pelo WhatsApp <span aria-hidden="true">↗</span></a></div><div class="visit-details"><div class="detail-row"><span class="detail-icon" aria-hidden="true">📍</span><div><strong>Onde estamos</strong><p id="address-value"></p><small>Sena Madureira – AC</small></div></div><div class="detail-row"><span class="detail-icon" aria-hidden="true">◷</span><div><strong>Horário de funcionamento</strong><p id="hours-value"></p></div></div><div class="detail-note" id="owner-note"></div></div></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-inner"><a class="brand brand-footer" href="#inicio"><span class="brand-mark" aria-hidden="true">🔥</span><span>Churrasquinho <strong>do Cristo</strong></span></a><p>Feito na brasa, com carinho. <span aria-hidden="true">♥</span></p><small>© <span id="year"></span> Churrasquinho do Cristo · Sena Madureira, AC</small></div></footer>
+
+  <aside class="mobile-cart-bar" id="mobile-cart-bar" aria-label="Resumo do pedido" hidden><div><span id="mobile-item-count">0 itens</span><strong id="mobile-total">R$ 0,00</strong></div><button class="button button-primary" id="mobile-view-order" type="button">Ver pedido <span aria-hidden="true">→</span></button></aside>
+
+  <dialog class="order-dialog" id="order-dialog" aria-labelledby="order-title">
+    <div class="dialog-header"><div><span class="eyebrow eyebrow-dark" id="dialog-eyebrow">Seu pedido</span><h2 id="order-title">Revise seu pedido</h2></div><button class="icon-button" id="close-dialog" type="button" aria-label="Fechar pedido">✕</button></div>
+    <section class="dialog-content" id="cart-view" aria-label="Itens no carrinho"><div id="order-items" class="order-items"></div><div id="empty-order" class="empty-order" hidden><span aria-hidden="true">🛒</span><strong>Seu carrinho está vazio</strong><p>Escolha algo gostoso no cardápio para começar.</p><button class="button button-outline" id="browse-menu" type="button">Continuar comprando</button></div><div class="order-summary" id="order-summary"><div><span>Subtotal dos produtos</span><strong id="subtotal-value">R$ 0,00</strong></div><div><span>Taxa de entrega</span><strong id="delivery-fee-value">R$ 0,00</strong></div><div class="total-row"><span>Total da compra</span><strong id="total-value">R$ 0,00</strong></div><small id="cart-service-note">Escolha retirada ou entrega ao finalizar.</small></div></section>
+    <form id="checkout-form" class="checkout-form-view" hidden novalidate>
+      <p class="form-intro">Informe seus dados e escolha como quer receber o pedido.</p>
+      <div class="form-grid"><label class="field field-wide">Nome completo<input name="customerName" autocomplete="name" required minlength="3"><span class="field-error" data-error="customerName"></span></label><label class="field">Telefone<input name="customerPhone" type="tel" autocomplete="tel" inputmode="tel" required minlength="8"><span class="field-error" data-error="customerPhone"></span></label></div>
+      <fieldset class="service-choice"><legend>Modalidade de atendimento</legend><label class="choice-card"><input type="radio" name="serviceType" value="pickup" required checked><span><strong>Retirar no local</strong><small>Sem taxa de entrega</small></span></label><label class="choice-card"><input type="radio" name="serviceType" value="delivery" required><span><strong>Receber em casa</strong><small>Taxa: <span id="delivery-fee-label"></span></small></span></label></fieldset>
+      <div class="pickup-address" id="pickup-address"><strong>Endereço para retirada</strong><p id="pickup-address-value"></p></div>
+      <div class="delivery-fields" id="delivery-fields" hidden><div class="form-grid"><label class="field field-wide">Rua<input name="street" autocomplete="address-line1" data-required-delivery><span class="field-error" data-error="street"></span></label><label class="field">Número<input name="houseNumber" autocomplete="address-line2" data-required-delivery><span class="field-error" data-error="houseNumber"></span></label><label class="field">Bairro<input name="neighborhood" autocomplete="address-level3" data-required-delivery><span class="field-error" data-error="neighborhood"></span></label><label class="field field-wide">Ponto de referência<input name="reference" data-required-delivery><span class="field-error" data-error="reference"></span></label><label class="field field-wide">Complemento (opcional)<input name="complement" autocomplete="address-line2"></label></div><p class="delivery-total-note">Taxa de entrega: <strong id="delivery-fee-form"></strong></p></div>
+    </form>
+    <section class="checkout-review-view" id="review-view" hidden aria-labelledby="review-heading"><h3 id="review-heading">Confira os dados do pedido</h3><div id="review-customer"></div><div id="review-items" class="review-items"></div><div id="review-service"></div><div class="review-totals"><div><span>Subtotal</span><strong id="review-subtotal"></strong></div><div><span>Taxa de entrega</span><strong id="review-fee"></strong></div><div class="total-row"><span>Total</span><strong id="review-total"></strong></div></div></section>
+    <div class="dialog-footer" id="dialog-footer"><button class="text-button" id="clear-order" type="button">Limpar carrinho</button><button class="button button-outline" id="continue-shopping" type="button">Continuar comprando</button><button class="button button-confirm" id="begin-checkout" type="button">Finalizar pedido</button></div>
+    <div class="dialog-footer" id="form-footer" hidden><button class="text-button" id="cancel-checkout" type="button">Cancelar</button><button class="button button-confirm" id="review-order" type="button">Revisar pedido</button></div>
+    <div class="dialog-footer" id="review-footer" hidden><button class="button button-outline" id="edit-order" type="button">Voltar e editar pedido</button><button class="button button-confirm" id="send-order" type="button">Confirmar pedido pelo WhatsApp</button></div>
+  </dialog>
+  <dialog class="product-dialog" id="product-dialog" aria-labelledby="product-dialog-title"><button class="icon-button product-dialog-close" id="close-product-dialog" type="button" aria-label="Fechar detalhes">✕</button><img id="product-dialog-image" alt=""><div class="product-dialog-copy"><span class="eyebrow eyebrow-dark" id="product-dialog-category"></span><h2 id="product-dialog-title"></h2><p id="product-dialog-description"></p><strong id="product-dialog-price"></strong></div></dialog>
+  <dialog class="custom-plate-dialog" id="custom-plate-dialog" aria-labelledby="custom-plate-title"><div class="dialog-header"><div><span class="eyebrow eyebrow-dark">Do seu jeito</span><h2 id="custom-plate-title">Monte seu prato</h2></div><button class="icon-button" id="close-custom-plate" type="button" aria-label="Fechar montagem">✕</button></div><form id="custom-plate-form"><p class="form-intro">Escolha uma proteína, uma base e até três acompanhamentos. O preço é calculado com os valores do cardápio.</p><div id="custom-plate-options"></div><p class="custom-extra-error" id="custom-extra-error" aria-live="polite"></p><div class="custom-plate-total"><span>Total do prato</span><strong id="custom-plate-total">R$ 0,00</strong></div><button class="button button-confirm custom-plate-add" type="submit">Adicionar prato ao carrinho</button></form></dialog>
+  <dialog class="beverage-dialog" id="beverage-dialog" aria-labelledby="beverage-title"><div class="dialog-header"><div><span class="eyebrow eyebrow-dark">Escolha sua bebida</span><h2 id="beverage-title">Personalize sua bebida</h2></div><button class="icon-button" id="close-beverage" type="button" aria-label="Fechar opções de bebida">✕</button></div><form id="beverage-form"><div id="beverage-options"></div><p class="beverage-price" id="beverage-price" aria-live="polite"></p><button class="button button-confirm beverage-add" type="submit">Adicionar ao carrinho</button></form></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

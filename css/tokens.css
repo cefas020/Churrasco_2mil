@@ -1,0 +1,20 @@
+:root {
+  /* Cores e medidas compartilhadas pela interface. */
+  --color-brown: #321b12;
+  --color-ink: #2b211c;
+  --color-cream: #fff8f0;
+  --color-orange: #e9a23b;
+  --color-green: #176b3a;
+  --color-green-dark: #10552d;
+  --color-white: #fff;
+  --color-muted: #70645d;
+  --color-border: #eadfd5;
+  --color-soft: #f5ede5;
+  --font-body: 'Inter', Arial, sans-serif;
+  --font-heading: 'Poppins', 'Inter', sans-serif;
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --shadow-soft: 0 10px 32px rgba(50, 27, 18, .09);
+  --content-width: 1160px;
+}
